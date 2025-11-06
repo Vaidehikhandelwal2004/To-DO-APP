@@ -1,0 +1,159 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #48345b 50%, #e736c4 100%);
+
+  color: #222;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 0;
+}
+
+
+.App {
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(24, 2, 2, 0.1);
+  padding: 40px 30px;
+  transition: all 0.3s ease-in-out;
+}
+
+.App:hover {
+  transform: translateY(-3px);
+}
+
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  color: #c01e9fbe;
+  margin-bottom: 25px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+
+form {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+form input {
+  flex: 1;
+  height: 45px;
+  border-radius: 10px;
+  border: 1.5px solid #deabe4;
+  outline: none;
+  padding: 0 14px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: #b8d7ef;
+  color: #070d13;
+}
+
+form input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 8px rgba(74, 144, 226, 0.3);
+  background-color: #fff;
+}
+
+form button {
+  height: 45px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #4a90e2, #357ae8);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s, transform 0.2s;
+}
+
+form button:hover {
+  background: linear-gradient(135deg, #357ae8, #2c65c8);
+  transform: scale(1.05);
+}
+
+
+.outerDiv {
+  width: 100%;
+}
+
+.outerDiv ul {
+  list-style: none;
+  padding: 0;
+}
+
+.outerDiv ul li {
+  background-color: #a1749a;
+  color: #fff;
+  padding: 14px 50px 14px 18px;
+  font-size: 1rem;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  word-break: break-word;
+  transition: all 0.3s ease;
+}
+
+.outerDiv ul li:hover {
+  background-color: #2f2f2f;
+  transform: translateY(-2px);
+}
+
+
+.outerDiv ul li span {
+  position: absolute;
+  right: 18px;
+  font-size: 22px;
+  cursor: pointer;
+  color: #f05454;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.outerDiv ul li span:hover {
+  color: #ff6b6b;
+  transform: scale(1.2);
+}
+
+
+.completetodo {
+  text-decoration: line-through;
+  color: #ce4747 !important;
+  background: #ffe46b !important;
+  transition: all 0.3s ease;
+}
+
+
+@media (max-width: 768px) {
+  .App {
+    width: 90%;
+    padding: 30px 20px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  form input,
+  form button {
+    flex-basis: 100%;
+    width: 100%;
+  }
+}
